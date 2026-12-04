@@ -1,5 +1,5 @@
 # Emu Detectors Lab
-
+ 
 App Android que executa os dois detectores Java fornecidos pelo usuário.
 
 ## Arquivos originais integrados
